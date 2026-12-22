@@ -1,0 +1,18 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+/assets/g/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/bg-*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/nuke-fx.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/mon-bird.webp
+  Cache-Control: public, max-age=31536000, immutable
+/assets/icon-*
+  Cache-Control: public, max-age=86400
+/assets/badge-*
+  Cache-Control: public, max-age=86400
+/sw.js
+  Cache-Control: no-cache
