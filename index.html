@@ -946,6 +946,8 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #auth .card{margin:auto;flex:none}
 #auth:not(.ld)::before{position:fixed}
 #auth #sfg{position:fixed}
+/* الشاشات العريضة (الكمبيوتر): الصورة كاملة بطول الشاشة وفي وسطها */
+@media (min-aspect-ratio:1/1){#auth #sfg{height:100dvh;width:calc(100dvh*941/1672)}}
 #auth.ld .card{display:none}
 #pbar{display:none;position:absolute;left:14.98%;top:79.6%;width:70.35%;height:3%;border-radius:999px;overflow:hidden}
 #auth.ld #pbar{display:block}
